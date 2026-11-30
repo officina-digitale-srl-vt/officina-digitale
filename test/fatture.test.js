@@ -29,3 +29,4 @@ test("uno sconto del 100 per cento azzera l'imponibile", () => {
   assert.strictEqual(calcolaTotale(righe, 100).totale, 0);
 });
 // riga di prova per il workflow di avviso, da non unire
+// seconda riga di prova
